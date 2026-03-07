@@ -18,10 +18,22 @@
     </header>
 
     <main>
-        <p>We would love to hear from you! feel free to reach out to us for any assistence.<a
-href="mailto:stanboutiques@gmail.com">stanboutiques@gmail.com</a>.</p>
-            <p>If you have any questions or need assistance, please feel free to contact us.</p>
-    </main>
+       <form action="acknowledgement.html" method="get">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <div class="buttons">
+            <button type="reset" class="clear-btn">Clear</button>
+            <button type="submit" class="submit-btn">Submit</button>
+        </div>
+    </form>
+</main>
 
     <footer>
         <p>&copy; 2026 My Retail Store. All rights reserved.</p>

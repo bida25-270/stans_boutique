@@ -51,6 +51,32 @@ section {
     margin-top: 10px;
     border-radius: 5px;
 }
+/* table styling */
+  table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #0077cc;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tr:hover {
+  background-color: #e6f2ff;
+}
 
 /* footer */
 footer {
